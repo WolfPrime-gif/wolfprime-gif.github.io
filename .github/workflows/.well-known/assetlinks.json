@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.wolfprime_gif.twa",
-        "sha256_cert_fingerprints": ["EB:A3:3D:EC:0F:DB:03:10:80:46:8A:C7:C2:E5:29:B5:9C:5A:15:63:49:C4:F4:56:6F:71:4E:4E:6C:2A:28:9B"]
-      }
-    }]
