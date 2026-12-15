@@ -12,7 +12,8 @@
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
-        "package_name": "io.github.wolfprime_gif.twa",
-        "sha256_cert_fingerprints": ["7E:6F:C2:37:FC:26:FC:F1:6A:FB:21:4A:46:FE:81:8C:BD:4E:58:4D:F0:D7:3C:CA:7E:05:07:AC:87:AF:6D:7A"]
+        "package_name": "io.github.wolfprime_gif.wolftracker",
+        "sha256_cert_fingerprints": ["8B:74:5C:CA:C4:E9:76:09:A4:89:6D:99:5F:86:31:30:38:5D:EA:BE:FC:3E:BA:3F:0A:56:0C:9A:CB:61:C6:1A"]
       }
     }]
+
